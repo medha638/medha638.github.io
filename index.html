@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medha · Software engineer</title>
+<meta name="description" content="Medha, software engineer. Backend services in Python and Java, retrieval-augmented LLM agents, and the guardrails that make them safe to deploy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fbf9f6;
+  --card:#ffffff;
+  --ink:#17130f;
+  --muted:#6d6459;
+  --line:#e6e0d7;
+  --accent:#b4441f;
+  --accent-soft:#f6ede7;
+  --serif:"Fraunces","Iowan Old Style",Palatino,Georgia,serif;
+  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --maxw:820px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#12100e;
+    --card:#1b1815;
+    --ink:#f4f0ea;
+    --muted:#a39a8d;
+    --line:#2c2823;
+    --accent:#e0744c;
+    --accent-soft:#2a1d16;
+  }
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:17px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+a{color:inherit;text-decoration:none;}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px;}
+.rule{height:3px;background:var(--accent);width:100%;}
+
+/* ---------- hero ---------- */
+header{padding:88px 0 64px;}
+.status{
+  display:inline-flex;align-items:center;gap:9px;
+  font-family:var(--mono);font-size:12px;letter-spacing:.06em;
+  text-transform:uppercase;color:var(--muted);
+  background:var(--card);border:1px solid var(--line);
+  border-radius:100px;padding:7px 15px 7px 12px;margin-bottom:34px;
+}
+.dot{width:7px;height:7px;border-radius:50%;background:#3f9d5c;box-shadow:0 0 0 3px rgba(63,157,92,.16);}
+h1{
+  font-family:var(--serif);
+  font-weight:700;
+  font-size:clamp(38px,7.2vw,68px);
+  line-height:1.02;
+  letter-spacing:-.028em;
+  margin:0 0 26px;
+  max-width:22ch;
+}
+h1 em{font-style:normal;color:var(--accent);}
+.lede{
+  font-size:clamp(17px,2.2vw,20px);
+  line-height:1.62;color:var(--muted);
+  max-width:58ch;margin:0 0 36px;
+}
+.lede strong{color:var(--ink);font-weight:600;}
+.links{display:flex;flex-wrap:wrap;gap:12px;align-items:center;}
+.pill{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:14.5px;font-weight:500;
+  padding:11px 19px;border-radius:100px;
+  border:1px solid var(--line);background:var(--card);
+  transition:border-color .18s ease,transform .18s ease,color .18s ease;
+}
+.pill:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px);}
+.pill.primary{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+.pill.primary:hover{background:var(--accent);border-color:var(--accent);color:#fff;}
+.pill svg{width:15px;height:15px;flex:none;}
+
+/* ---------- sections ---------- */
+section{padding:64px 0;border-top:1px solid var(--line);}
+.section-head{display:flex;align-items:baseline;gap:16px;margin-bottom:38px;}
+h2{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(24px,3.4vw,31px);
+  letter-spacing:-.018em;line-height:1.2;margin:0;
+}
+.section-head .count{
+  font-family:var(--mono);font-size:12px;color:var(--muted);
+  letter-spacing:.08em;
+}
+
+/* ---------- work ---------- */
+.project{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:30px 30px 26px;
+  margin-bottom:18px;
+  position:relative;
+  overflow:hidden;
+  transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+.project::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:3px;
+  background:var(--accent);transform:scaleY(0);transform-origin:top;
+  transition:transform .28s cubic-bezier(.2,.7,.3,1);
+}
+.project:hover{border-color:color-mix(in srgb,var(--accent) 40%,var(--line));transform:translateY(-2px);box-shadow:0 10px 30px -18px rgba(0,0,0,.3);}
+.project:hover::before{transform:scaleY(1);}
+.project-top{display:flex;gap:16px;align-items:baseline;margin-bottom:8px;}
+.num{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.08em;flex:none;padding-top:5px;}
+.project h3{font-family:var(--serif);font-weight:600;font-size:23px;letter-spacing:-.014em;margin:0;line-height:1.25;}
+.stack{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--muted);
+  margin:0 0 16px 34px;
+}
+.project ul{margin:0 0 18px 34px;padding-left:17px;}
+.project li{margin-bottom:8px;color:var(--muted);}
+.project li:last-child{margin-bottom:0;}
+.project li strong{color:var(--ink);font-weight:600;}
+.go{
+  margin-left:34px;display:inline-flex;align-items:center;gap:7px;
+  font-size:14.5px;font-weight:500;color:var(--accent);
+  border-bottom:1px solid transparent;transition:gap .18s ease;
+}
+.go:hover{gap:11px;}
+
+/* ---------- experience ---------- */
+.job{padding-left:22px;border-left:1px solid var(--line);position:relative;margin-bottom:34px;}
+.job:last-child{margin-bottom:0;}
+.job::before{
+  content:"";position:absolute;left:-4.5px;top:9px;
+  width:8px;height:8px;border-radius:50%;
+  background:var(--accent);
+}
+.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 18px;}
+.job-head strong{font-size:18px;font-weight:600;letter-spacing:-.008em;}
+.job-head em{font-style:normal;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.03em;white-space:nowrap;}
+.place{color:var(--muted);font-size:14.5px;margin:3px 0 14px;}
+.job ul{margin:0;padding-left:17px;}
+.job li{margin-bottom:7px;color:var(--muted);}
+.job li:last-child{margin-bottom:0;}
+
+/* ---------- skills ---------- */
+.skills{display:grid;gap:0;}
+.skill-row{
+  display:grid;grid-template-columns:158px 1fr;gap:20px;
+  padding:15px 0;border-bottom:1px solid var(--line);align-items:baseline;
+}
+.skill-row:first-child{padding-top:0;}
+.skill-row:last-child{border-bottom:none;padding-bottom:0;}
+.skill-row dt{
+  font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--muted);margin:0;
+}
+.skill-row dd{margin:0;font-size:16px;}
+
+/* ---------- education ---------- */
+.edu{margin-bottom:28px;}
+.edu:last-child{margin-bottom:0;}
+.edu strong{font-size:18px;font-weight:600;letter-spacing:-.008em;display:block;margin-bottom:3px;}
+.edu .place{margin:0;}
+
+/* ---------- footer ---------- */
+footer{padding:76px 0 88px;border-top:1px solid var(--line);}
+footer .big{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(26px,4.6vw,38px);line-height:1.16;
+  letter-spacing:-.022em;margin:0 0 30px;max-width:20ch;
+}
+footer .big em{font-style:normal;color:var(--accent);}
+.colophon{
+  margin-top:56px;font-family:var(--mono);font-size:11.5px;
+  letter-spacing:.05em;text-transform:uppercase;color:var(--muted);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
+}
+
+/* ---------- motion ---------- */
+.reveal{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.3,1) forwards;}
+.reveal:nth-child(1){animation-delay:.02s;}
+.reveal:nth-child(2){animation-delay:.09s;}
+.reveal:nth-child(3){animation-delay:.16s;}
+.reveal:nth-child(4){animation-delay:.23s;}
+@keyframes rise{to{opacity:1;transform:none;}}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;animation:none;}
+  html{scroll-behavior:auto;}
+  *{transition:none!important;}
+}
+
+@media (max-width:640px){
+  body{font-size:16px;}
+  .wrap{padding:0 20px;}
+  header{padding:56px 0 44px;}
+  section{padding:48px 0;}
+  .project{padding:24px 20px 22px;}
+  .stack,.project ul,.go{margin-left:0;}
+  .project-top{gap:11px;}
+  .skill-row{grid-template-columns:1fr;gap:3px;padding:13px 0;}
+  footer{padding:56px 0 64px;}
+}
+</style>
+</head>
+<body>
+<div class="rule"></div>
+
+<header>
+  <div class="wrap">
+    <div class="status reveal"><span class="dot"></span> Bangalore, India · open to full-time roles</div>
+    <h1 class="reveal">Software <em>engineer</em></h1>
+    <p class="lede reveal">
+      I build <strong>backend services in Python and Java</strong>, and retrieval-augmented LLM
+      agents with the guardrails that make them safe enough to put in front of real users.
+      Currently finishing an MCA in AI, ML and Data Science.
+    </p>
+    <div class="links reveal">
+      <a class="pill primary" href="./Medha_Resume.pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Resume
+      </a>
+      <a class="pill" href="https://github.com/medha638">GitHub</a>
+      <a class="pill" href="https://linkedin.com/in/medha-334122338">LinkedIn</a>
+      <a class="pill" href="mailto:medhamac219@gmail.com">Email</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><h2>Selected work</h2><span class="count">03</span></div>
+
+    <article class="project">
+      <div class="project-top"><span class="num">01</span><h3>AI IT Helpdesk Agent</h3></div>
+      <p class="stack">Python · FastAPI · RAG · Streamlit · Gemini</p>
+      <ul>
+        <li>An LLM agent that reads IT support tickets and resolves them across three workflows: account lookup, account unlock and escalation.</li>
+        <li>Answers are grounded in a retrieved knowledge base, so it cites internal documentation instead of inventing policy.</li>
+        <li><strong>High-risk actions pause</strong> and wait for a human decision through a REST endpoint, with every approval and rejection written to an audit log.</li>
+        <li>Rejections are handled in code, not by the model, after testing showed it would claim an unlock that a human had refused. The model cannot narrate an outcome it did not produce.</li>
+        <li>FastAPI backend with background workers so ticket processing never blocks the API, plus a Streamlit dashboard showing the live agent trace.</li>
+        <li><strong>9 of 10 evaluation cases pass</strong>, covering tool choice, a prompt-injection attempt, an unknown user and a security escalation.</li>
+      </ul>
+      <a class="go" href="https://github.com/medha638/Helpdesk-Agent">View the code <span aria-hidden="true">→</span></a>
+    </article>
+
+    <article class="project">
+      <div class="project-top"><span class="num">02</span><h3>AI Interview Coach</h3></div>
+      <p class="stack">React · Flask · Gemini API</p>
+      <ul>
+        <li>A mock-interview web app: a React front end against a Flask backend, with the Gemini API driving a multi-turn interview.</li>
+        <li>Built the API layer and the front-end state handling that carries conversation context between turns.</li>
+      </ul>
+      <a class="go" href="https://github.com/medha638/ai-interview-pro">View the code <span aria-hidden="true">→</span></a>
+    </article>
+
+    <article class="project">
+      <div class="project-top"><span class="num">03</span><h3>E-Fashion</h3></div>
+      <p class="stack">Django · MySQL · JavaScript</p>
+      <ul>
+        <li>A full-stack e-commerce site with product listing and product detail pages, built and shipped during a three-month internship.</li>
+        <li>Product and customer records modelled in MySQL behind a Django backend, with a responsive front end.</li>
+      </ul>
+      <a class="go" href="https://github.com/medha638/E-Fashion-website">View the code <span aria-hidden="true">→</span></a>
+    </article>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><h2>Experience</h2></div>
+    <div class="job">
+      <div class="job-head"><strong>Software Development Intern</strong><em>Apr 2025 – Jun 2025</em></div>
+      <p class="place">Digisnare Technologies LLP · Kalaburagi</p>
+      <ul>
+        <li>Built and shipped two production pages of the E-Fashion e-commerce site using Django, MySQL and JavaScript.</li>
+        <li>Designed the MySQL schema for product and customer records and wired it to the Django backend.</li>
+        <li>Debugged and tested before release, working within the team's Git and code review workflow.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><h2>Skills</h2></div>
+    <dl class="skills">
+      <div class="skill-row"><dt>Languages</dt><dd>Python, Java, SQL, JavaScript</dd></div>
+      <div class="skill-row"><dt>AI / ML</dt><dd>LLMs, retrieval-augmented generation, tool calling, machine learning fundamentals</dd></div>
+      <div class="skill-row"><dt>Backend</dt><dd>FastAPI, Django, Flask, REST APIs, Postman</dd></div>
+      <div class="skill-row"><dt>Frontend</dt><dd>React.js, Streamlit, HTML, CSS</dd></div>
+      <div class="skill-row"><dt>Databases</dt><dd>MySQL, SQLite</dd></div>
+      <div class="skill-row"><dt>Tools</dt><dd>Git, GitHub</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><h2>Education</h2></div>
+    <div class="edu">
+      <strong>Master of Computer Applications, AI, ML &amp; Data Science</strong>
+      <p class="place">Swami Vivekananda Yoga Anusandhana Samsthana, Bangalore · 2025 – 2027 expected · CGPA 9.0</p>
+    </div>
+    <div class="edu">
+      <strong>Bachelor of Computer Applications</strong>
+      <p class="place">Sharnbasva University, Kalaburagi · Nov 2022 – Jul 2025 · CGPA 8.91</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Looking for a 2027-batch role in software engineering or <em>applied AI</em>.</p>
+    <div class="links">
+      <a class="pill primary" href="mailto:medhamac219@gmail.com">Email me</a>
+      <a class="pill" href="https://linkedin.com/in/medha-334122338">LinkedIn</a>
+      <a class="pill" href="https://github.com/medha638">GitHub</a>
+    </div>
+    <div class="colophon"><span>Medha · Bangalore</span><span>Built by hand</span></div>
+  </div>
+</footer>
+</body>
+</html>
